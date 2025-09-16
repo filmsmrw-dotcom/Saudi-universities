@@ -1,0 +1,81 @@
+/* التنسيق العام */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f2f8ff;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    direction: rtl;
+  }
+  
+  /* صندوق الحاوية */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 12px;
+  }
+  
+  /* عنوان الصفحة */
+  .title-box {
+    text-align: center;
+    margin-bottom: 30px;
+    border: 3px solid #1E90FF;
+    padding: 20px;
+    border-radius: 15px;
+    background: #e0f0ff;
+    font-weight: bold;
+    font-size: 28px;
+    color: #1E90FF;
+  }
+  
+  /* قائمة الجامعات */
+  .universities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  /* بطاقة الجامعة */
+  .university-card {
+    border: 2px solid #1E90FF;
+    padding: 15px 25px;
+    border-radius: 10px;
+    background: #f9fbff;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .university-card:hover {
+    box-shadow: 0 4px 12px rgba(30, 144, 255, 0.3);
+  }
+  
+  .university-card h2 {
+    margin-top: 0;
+  }
+  
+  /* الروابط */
+  .university-card a {
+    color: #1E90FF;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .university-card a:hover {
+    text-decoration: underline;
+  }
+  
+  /* معلومات الطالبة والمعلمات */
+  .footer-info {
+    border-top: 2px solid #ddd;
+    padding-top: 20px;
+    font-size: 18px;
+    color: #555;
+  }
+  
+  .footer-info h3 {
+    color: #1E90FF;
+    margin-bottom: 8px;
+  }
